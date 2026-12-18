@@ -2,7 +2,7 @@
 """One line: the out-of-office auto-reply a cat leaves on vacation cover.
 
 The cat writes like management, because in the cat's view it is:
-meetings cancelled, sunny spot booked, treats as the escalation path.
+meetings cancelled, the sunny spot booked, treats as the escalation path.
 """
 import os
 
