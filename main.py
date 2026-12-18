@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Revision: line sharpened and gate limit re-checked before submission.
+# Revision: line sharpened, gate limit re-checked, and the cat kept in charge.
 """One line: the out-of-office auto-reply a cat leaves while its owner is on vacation."""
 import os
 
